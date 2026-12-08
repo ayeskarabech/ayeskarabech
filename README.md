@@ -1,24 +1,35 @@
 # Olá, eu sou Ayeska! 👋
 
-Graduanda em Sistemas de Informação @UFRPE, atuando como Estagiária em Dados no Núcleo de Gestão por Resultados na Educação (SEPLAG/PE).
+Graduanda em Sistemas de Informação na **UFRPE**, atuando como **Estagiária em Dados** no Núcleo de Gestão por Resultados na Educação (**NGR-EDU / SEPLAG-PE**).
+
+Foco em **Análise e Engenharia de Dados, Modelagem Relacional e Qualidade de Software (QA)**.
+
+---
+
+### 🔭 Atuação Atual
+
+- 📊 **Dados & BI (SEPLAG-PE):** Processos de ETL, modelagem e estruturação de dicionários de dados (PostgreSQL), governança de dados, desenvolvimento de painéis estratégicos e simuladores web.
+- 🧪 **Qualidade de Software (Projeto se.LAV / UFRPE):** Extensionista atuando com testes funcionais, testes de caixa-preta e documentação de qualidade em um sistema especialista de apoio à investigação.
+- 📚 **Foco de Estudo:** Python aplicado a dados, SQL avançado, arquitetura relacional e fundamentos de Machine Learning.
 
 ---
 
 ### 🛠️ Tecnologias e Ferramentas
 
-* **Linguagens:** Java, Python
-* **Bancos de Dados:** PostgreSQL, Supabase, MySQL
-* **Ferramentas:** Git/GitHub, VS Code, IntelliJ, Excel, Power BI, Power Query, QlikView
+- **Linguagens:** Python, Java, SQL, JavaScript (HTML/CSS)
+- **Dados & Business Intelligence:** Power BI, Power Query, QlikView, Excel/Sheets
+- **Bancos de Dados:** PostgreSQL, SQLite
+- **Ferramentas & Qualidade:** Git/GitHub, VS Code, DBeaver, pgAdmin, Testes Manuais & Caixa-Preta
 
 ---
 
-### 🚀 Projetos em Destaque
+### 🚀 Projetos Pessoais em Destaque
 
 #### ⚖️ PreviGest — Sistema de Gestão Jurídica & IA PreviMind
-Desenvolvimento de uma solução desktop nativa voltada para a advocacia previdenciária. O ecossistema conta com uma API local em Python integrada a um banco de dados relacional em nuvem (Supabase/PostgreSQL), controle de acessos dinâmicos por planos de assinatura (SaaS) e um motor de Inteligência Artificial próprio conectado à API do Gemini para varredura de jurisprudência e geração automatizada de minutas processuais de alta complexidade.
+Solução desktop voltada para a advocacia previdenciária, construída com API local em **Python** integrada a banco de dados relacional em nuvem (**PostgreSQL**), controle de acesso por planos (SaaS) e integração com a API do Gemini para análise de jurisprudência e apoio na geração de minutas processuais.
 
-#### 🌱 EcoCity — Gestão de Logística Reversa
-Sistema backend desenvolvido em Java para o gerenciamento inteligente de descarte de resíduos. O projeto aplica conceitos avançados de POO, encapsulamento rígido e arquitetura limpa para a validação de regras de negócio complexas.
+#### 🌱 EcoCity — Gestão de Coleta Primária e Logística Reversa
+Sistema desktop desenvolvido em **Java (POO e Swing)** voltado ao incentivo da segregação primária de resíduos por meio de pontuação gamificada e recompensas. O projeto aplica encapsulamento, organização em camadas e validação de regras de negócio.
 
 ---
 
@@ -33,5 +44,5 @@ Sistema backend desenvolvido em Java para o gerenciamento inteligente de descart
 
 ### ✉️ Como me encontrar
 
-* 💼 [LinkedIn](https://linkedin.com/in/ayeskarabech)
-* 📧 [E-mail](mailto:ayeska.rabech@ufrpe.br)
+- 💼 [LinkedIn](https://linkedin.com/in/ayeskarabech)
+- 📧 [E-mail](mailto:ayeska.rabech@ufrpe.br)
